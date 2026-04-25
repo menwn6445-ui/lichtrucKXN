@@ -1,0 +1,1707 @@
+{
+  "staff": [
+    {
+      "name": "Quân",
+      "role": "CocI",
+      "id": "_txcu9fvkx",
+      "color": "#1a5276"
+    },
+    {
+      "name": "KTV Hiền",
+      "role": "CocII",
+      "id": "_b0umwjzh5",
+      "color": "#1e8449"
+    },
+    {
+      "name": "Lan a",
+      "role": "HV",
+      "id": "_6k1msfca5",
+      "color": "#7d3c98"
+    },
+    {
+      "name": "Linh",
+      "role": "HV",
+      "id": "_62fay1jux",
+      "color": "#b7950b"
+    },
+    {
+      "name": "BS Linh",
+      "role": "CocII",
+      "id": "_3wywa6r7f",
+      "color": "#cb4335"
+    },
+    {
+      "name": "Minh",
+      "role": "HV",
+      "id": "_hj9hf4f8s",
+      "color": "#1a6fa0"
+    },
+    {
+      "name": "T.Anh",
+      "role": "CocI",
+      "id": "_k3ekz9jsu",
+      "color": "#117a65"
+    },
+    {
+      "name": "Ly a",
+      "role": "CocII",
+      "id": "_rcdmj4k5j",
+      "color": "#784212"
+    },
+    {
+      "name": "Quyết",
+      "role": "HV",
+      "id": "_9s7dtf7by",
+      "color": "#4d5656"
+    },
+    {
+      "name": "Lan b",
+      "role": "HV",
+      "id": "_q2mpotw2t",
+      "color": "#2471a3"
+    },
+    {
+      "name": "Lương",
+      "role": "CocI",
+      "id": "_ppepch2as",
+      "color": "#1a5276"
+    },
+    {
+      "name": "BS Thảo",
+      "role": "CocII",
+      "id": "_e7qloxdzt",
+      "color": "#1e8449"
+    },
+    {
+      "name": "Việt",
+      "role": "CocIII",
+      "id": "_oo21wcxfk",
+      "color": "#7d3c98"
+    },
+    {
+      "name": "Ly b",
+      "role": "HV",
+      "id": "_4xtlk56vz",
+      "color": "#b7950b"
+    },
+    {
+      "name": "Phượng",
+      "role": "CocI",
+      "id": "_vkkkhs5w6",
+      "color": "#cb4335"
+    },
+    {
+      "name": "Long",
+      "role": "CocII",
+      "id": "_bx6momfer",
+      "color": "#1a6fa0"
+    },
+    {
+      "name": "Phương",
+      "role": "CocIII",
+      "id": "_9k8rehrbl",
+      "color": "#117a65"
+    },
+    {
+      "name": "Chiến",
+      "role": "HV",
+      "id": "_9rjk3l7es",
+      "color": "#784212"
+    },
+    {
+      "name": "Hà a",
+      "role": "CocI",
+      "id": "_2am6jqrlr",
+      "color": "#4d5656"
+    },
+    {
+      "name": "Hà b",
+      "role": "CocI",
+      "id": "_gssubi3yd",
+      "color": "#2471a3"
+    },
+    {
+      "name": "Thơi",
+      "role": "CocII",
+      "id": "_rojw1y36n",
+      "color": "#1a5276"
+    },
+    {
+      "name": "Duyệt",
+      "role": "CocIII",
+      "id": "_x6ukpwy21",
+      "color": "#1e8449"
+    },
+    {
+      "name": "Huy",
+      "role": "HV",
+      "id": "_a53i1p8x4",
+      "color": "#7d3c98"
+    },
+    {
+      "name": "Nhài",
+      "role": "CocI",
+      "id": "_a3kbt78vo",
+      "color": "#b7950b"
+    },
+    {
+      "name": "Dũng",
+      "role": "HV",
+      "id": "_ryx378jwc",
+      "color": "#cb4335"
+    },
+    {
+      "name": "Trang",
+      "role": "HV",
+      "id": "_rgqqj6kja",
+      "color": "#1a6fa0"
+    },
+    {
+      "name": "Mến",
+      "role": "CocI",
+      "id": "_fatsg4b4g",
+      "color": "#117a65"
+    },
+    {
+      "name": "Đức",
+      "role": "CocII",
+      "id": "_88bksz8fv",
+      "color": "#784212"
+    },
+    {
+      "name": "Huyền",
+      "role": "HV",
+      "id": "_cvui6h21z",
+      "color": "#4d5656"
+    },
+    {
+      "name": "Sơn",
+      "role": "HV",
+      "id": "_rhbw97qjq",
+      "color": "#2471a3"
+    },
+    {
+      "id": "_9z8rngk4e",
+      "name": "Sang",
+      "role": "HV",
+      "color": "#1a5276"
+    },
+    {
+      "id": "_xy22fn4rt",
+      "name": "Đức b",
+      "role": "HV",
+      "color": "#cb4335"
+    },
+    {
+      "id": "_4zpmxyvpm",
+      "name": "Trường",
+      "role": "HV",
+      "color": "#cb4335"
+    },
+    {
+      "id": "_exmd28sl5",
+      "name": "TS Hoàng",
+      "role": "CocI",
+      "color": "#1a5276"
+    },
+    {
+      "id": "_urgevb0zs",
+      "name": "Bảo",
+      "role": "HV",
+      "color": "#1a5276"
+    },
+    {
+      "id": "_yn557z6pl",
+      "name": "Nhung",
+      "role": "HV",
+      "color": "#1a5276"
+    }
+  ],
+  "teams": [
+    {
+      "id": "_9x3dt3gix",
+      "name": "Nhóm 1",
+      "type": "tua",
+      "members": [
+        "_txcu9fvkx",
+        "_b0umwjzh5",
+        "_6k1msfca5",
+        "_62fay1jux"
+      ]
+    },
+    {
+      "id": "_9nem2ppw6",
+      "name": "Nhóm 2",
+      "type": "tua",
+      "members": [
+        "_ppepch2as",
+        "_e7qloxdzt",
+        "_oo21wcxfk",
+        "_q2mpotw2t"
+      ]
+    },
+    {
+      "id": "_e9m6sk8dz",
+      "name": "Nhóm 3",
+      "type": "tua",
+      "members": [
+        "_k3ekz9jsu",
+        "_rcdmj4k5j",
+        "_4xtlk56vz",
+        "_9s7dtf7by"
+      ]
+    },
+    {
+      "id": "_cqacp6k0n",
+      "name": "Nhóm 4",
+      "type": "tua",
+      "members": [
+        "_vkkkhs5w6",
+        "_bx6momfer",
+        "_9k8rehrbl",
+        "_9rjk3l7es"
+      ]
+    },
+    {
+      "id": "_ppbsqal4v",
+      "name": "Nhóm 5.1",
+      "type": "tua",
+      "members": [
+        "_2am6jqrlr",
+        "_88bksz8fv",
+        "_urgevb0zs",
+        "_cvui6h21z",
+        "_hj9hf4f8s"
+      ]
+    },
+    {
+      "id": "_atbmx4g8h",
+      "name": "Nhóm 5.2",
+      "type": "tua",
+      "members": [
+        "_fatsg4b4g",
+        "_88bksz8fv",
+        "_urgevb0zs",
+        "_cvui6h21z",
+        "_hj9hf4f8s"
+      ]
+    },
+    {
+      "id": "_idpmakthp",
+      "name": "Nhóm 6",
+      "type": "tua",
+      "members": [
+        "_gssubi3yd",
+        "_rojw1y36n",
+        "_x6ukpwy21",
+        "_a53i1p8x4"
+      ]
+    },
+    {
+      "id": "_5pzrrvs5j",
+      "name": "Nhóm 7",
+      "type": "tua",
+      "members": [
+        "_a3kbt78vo",
+        "_3wywa6r7f",
+        "_ryx378jwc",
+        "_rgqqj6kja"
+      ]
+    }
+  ],
+  "schedule": {
+    "2026-3": {
+      "3": {
+        "tua": [
+          "_9x3dt3gix"
+        ],
+        "tang": []
+      },
+      "30": {
+        "tua": [
+          "_idpmakthp"
+        ],
+        "tang": []
+      },
+      "31": {
+        "tua": [
+          "_2d0d3p4tx",
+          "_5pzrrvs5j"
+        ],
+        "tang": []
+      }
+    },
+    "2026-4": {
+      "1": {
+        "tua": [
+          "_2d0d3p4tx",
+          "_9x3dt3gix"
+        ],
+        "tang": []
+      },
+      "2": {
+        "tua": [
+          "_9nem2ppw6"
+        ],
+        "tang": []
+      },
+      "3": {
+        "tua": [
+          "_e9m6sk8dz"
+        ],
+        "tang": []
+      },
+      "4": {
+        "tua": [
+          "_cqacp6k0n"
+        ],
+        "tang": [
+          {
+            "rowId": "_uaf5dfv2m",
+            "type": "team",
+            "teamId": "_5pzrrvs5j",
+            "members": [
+              "_a3kbt78vo",
+              "_3wywa6r7f",
+              "_ryx378jwc",
+              "_rgqqj6kja"
+            ]
+          },
+          {
+            "rowId": "_0uyde0n1y",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_rhbw97qjq"
+            ]
+          },
+          {
+            "rowId": "_d4xjppyog",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_2am6jqrlr",
+              "_cvui6h21z"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "5": {
+        "tua": [
+          "_idpmakthp"
+        ],
+        "tang": [
+          {
+            "rowId": "_ent734rfd",
+            "type": "team",
+            "teamId": "_9x3dt3gix",
+            "members": [
+              "_txcu9fvkx",
+              "_b0umwjzh5",
+              "_6k1msfca5",
+              "_62fay1jux",
+              "_9rjk3l7es"
+            ]
+          },
+          {
+            "rowId": "_gricvejfk",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_88bksz8fv",
+              "_hj9hf4f8s"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "6": {
+        "tua": [
+          "_5pzrrvs5j"
+        ],
+        "tang": []
+      },
+      "7": {
+        "tua": [
+          "_9x3dt3gix"
+        ],
+        "tang": []
+      },
+      "8": {
+        "tua": [
+          "_9nem2ppw6"
+        ],
+        "tang": []
+      },
+      "9": {
+        "tua": [
+          "_e9m6sk8dz"
+        ],
+        "tang": []
+      },
+      "10": {
+        "tua": [
+          "_cqacp6k0n"
+        ],
+        "tang": [],
+        "swaps": {
+          "_cqacp6k0n": {
+            "_9z8rngk4e": "_9rjk3l7es"
+          }
+        }
+      },
+      "11": {
+        "tua": [
+          "_atbmx4g8h"
+        ],
+        "tang": [
+          {
+            "rowId": "_uf5u1rtd4",
+            "type": "team",
+            "teamId": "_9x3dt3gix",
+            "members": [
+              "_txcu9fvkx",
+              "_b0umwjzh5",
+              "_6k1msfca5",
+              "_62fay1jux"
+            ]
+          },
+          {
+            "rowId": "_pasxntped",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_4zpmxyvpm"
+            ]
+          },
+          {
+            "rowId": "_m8lnx01sh",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_gssubi3yd",
+              "_rojw1y36n"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "12": {
+        "tua": [
+          "_5pzrrvs5j"
+        ],
+        "tang": [
+          {
+            "rowId": "_k8kp3mn18",
+            "type": "team",
+            "teamId": "_9nem2ppw6",
+            "members": [
+              "_ppepch2as",
+              "_e7qloxdzt",
+              "_oo21wcxfk",
+              "_q2mpotw2t"
+            ]
+          },
+          {
+            "rowId": "_xj3vum6gu",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_x6ukpwy21",
+              "_a53i1p8x4"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "13": {
+        "tua": [
+          "_9x3dt3gix"
+        ],
+        "tang": []
+      },
+      "14": {
+        "tua": [
+          "_9nem2ppw6"
+        ],
+        "tang": []
+      },
+      "15": {
+        "tua": [
+          "_e9m6sk8dz"
+        ],
+        "tang": []
+      },
+      "16": {
+        "tua": [
+          "_cqacp6k0n"
+        ],
+        "tang": []
+      },
+      "17": {
+        "tua": [
+          "_ppbsqal4v"
+        ],
+        "tang": []
+      },
+      "18": {
+        "tua": [
+          "_idpmakthp"
+        ],
+        "tang": [
+          {
+            "rowId": "_awz9te51r",
+            "type": "team",
+            "teamId": null,
+            "members": []
+          },
+          {
+            "rowId": "_pyw123di0",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_4zpmxyvpm"
+            ]
+          },
+          {
+            "rowId": "_hnb1zxs5r",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_a3kbt78vo",
+              "_rgqqj6kja"
+            ]
+          },
+          {
+            "rowId": "_9nqmrwb3g",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_ppepch2as",
+              "_x6ukpwy21",
+              "_e7qloxdzt",
+              "_q2mpotw2t"
+            ]
+          },
+          {
+            "rowId": "_xgpowq1e6",
+            "type": "person",
+            "teamId": null,
+            "members": []
+          }
+        ],
+        "swaps": {
+          "_idpmakthp": {
+            "_x6ukpwy21": "_oo21wcxfk"
+          }
+        }
+      },
+      "19": {
+        "tua": [
+          "_9x3dt3gix"
+        ],
+        "tang": [
+          {
+            "rowId": "_z4rhwtgld",
+            "type": "team",
+            "teamId": "_e9m6sk8dz",
+            "members": [
+              "_k3ekz9jsu",
+              "_rcdmj4k5j",
+              "_4xtlk56vz",
+              "_9s7dtf7by"
+            ]
+          },
+          {
+            "rowId": "_jwef86dx2",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_3wywa6r7f",
+              "_ryx378jwc"
+            ]
+          },
+          {
+            "rowId": "_y9ngnlhzz",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_yn557z6pl"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "20": {
+        "tua": [
+          "_9nem2ppw6"
+        ],
+        "tang": []
+      },
+      "21": {
+        "tua": [
+          "_e9m6sk8dz"
+        ],
+        "tang": []
+      },
+      "22": {
+        "tua": [
+          "_cqacp6k0n"
+        ],
+        "tang": []
+      },
+      "23": {
+        "tua": [
+          "_atbmx4g8h"
+        ],
+        "tang": []
+      },
+      "24": {
+        "tua": [
+          "_idpmakthp"
+        ],
+        "tang": []
+      },
+      "25": {
+        "tua": [
+          "_5pzrrvs5j"
+        ],
+        "tang": [
+          {
+            "rowId": "_2uf1h0c6l",
+            "type": "team",
+            "teamId": "_e9m6sk8dz",
+            "members": [
+              "_k3ekz9jsu",
+              "_rcdmj4k5j",
+              "_4xtlk56vz",
+              "_9s7dtf7by"
+            ]
+          },
+          {
+            "rowId": "_d73yjl5ke",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_4zpmxyvpm"
+            ]
+          }
+        ],
+        "swaps": {
+          "_5pzrrvs5j": {
+            "_3wywa6r7f": "_ppepch2as"
+          }
+        }
+      },
+      "26": {
+        "tua": [
+          "_9nem2ppw6"
+        ],
+        "tang": [
+          {
+            "rowId": "_4oypehntp",
+            "type": "team",
+            "teamId": "_cqacp6k0n",
+            "members": [
+              "_vkkkhs5w6",
+              "_bx6momfer",
+              "_9k8rehrbl",
+              "_9rjk3l7es"
+            ]
+          },
+          {
+            "rowId": "_e5ltnz812",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_exmd28sl5"
+            ]
+          },
+          {
+            "rowId": "_4g9j9ohdk",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_yn557z6pl"
+            ]
+          }
+        ],
+        "swaps": {
+          "_9nem2ppw6": {
+            "_oo21wcxfk": "_b0umwjzh5",
+            "_ppepch2as": "_3wywa6r7f"
+          }
+        }
+      },
+      "27": {
+        "tua": [
+          "_e9m6sk8dz"
+        ],
+        "tang": [
+          {
+            "rowId": "_g33nlm3c5",
+            "type": "team",
+            "teamId": "_9x3dt3gix",
+            "members": [
+              "_txcu9fvkx",
+              "_b0umwjzh5",
+              "_6k1msfca5",
+              "_62fay1jux"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "28": {
+        "tua": [
+          "_cqacp6k0n"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "29": {
+        "tua": [
+          "_ppbsqal4v"
+        ],
+        "tang": [],
+        "swaps": {
+          "_ppbsqal4v": {
+            "_88bksz8fv": "_a3kbt78vo"
+          }
+        }
+      },
+      "30": {
+        "tua": [
+          "_idpmakthp"
+        ],
+        "tang": [
+          {
+            "rowId": "_xbewrqfdr",
+            "type": "team",
+            "teamId": "_ppbsqal4v",
+            "members": [
+              "_2am6jqrlr",
+              "_88bksz8fv",
+              "_urgevb0zs",
+              "_cvui6h21z",
+              "_hj9hf4f8s"
+            ]
+          },
+          {
+            "rowId": "_52zvsbrr8",
+            "type": "person",
+            "teamId": null,
+            "members": []
+          }
+        ],
+        "swaps": {}
+      }
+    },
+    "2026-5": {
+      "1": {
+        "tua": [
+          "_5pzrrvs5j"
+        ],
+        "tang": [
+          {
+            "rowId": "_x2fb3q5gr",
+            "type": "team",
+            "teamId": "_idpmakthp",
+            "members": [
+              "_gssubi3yd",
+              "_rojw1y36n",
+              "_x6ukpwy21",
+              "_a53i1p8x4"
+            ]
+          },
+          {
+            "rowId": "_qcqptfyh8",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_exmd28sl5"
+            ]
+          }
+        ],
+        "swaps": {
+          "_5pzrrvs5j": {
+            "_a3kbt78vo": "_2am6jqrlr",
+            "_3wywa6r7f": "_oo21wcxfk"
+          }
+        }
+      },
+      "2": {
+        "tua": [
+          "_9x3dt3gix"
+        ],
+        "tang": [
+          {
+            "rowId": "_ejeaaybtv",
+            "type": "team",
+            "teamId": "_cqacp6k0n",
+            "members": [
+              "_vkkkhs5w6",
+              "_bx6momfer",
+              "_9k8rehrbl",
+              "_9rjk3l7es"
+            ]
+          },
+          {
+            "rowId": "_w47yn16bs",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_yn557z6pl"
+            ]
+          },
+          {
+            "rowId": "_9e3owpv2u",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_urgevb0zs"
+            ]
+          }
+        ],
+        "swaps": {
+          "_9x3dt3gix": {
+            "_txcu9fvkx": "_ppepch2as",
+            "_b0umwjzh5": "_3wywa6r7f"
+          }
+        }
+      },
+      "3": {
+        "tua": [
+          "_e9m6sk8dz"
+        ],
+        "tang": [
+          {
+            "rowId": "_g5eb0v1dr",
+            "type": "team",
+            "teamId": "_9nem2ppw6",
+            "members": [
+              "_ppepch2as",
+              "_e7qloxdzt",
+              "_oo21wcxfk",
+              "_q2mpotw2t"
+            ]
+          },
+          {
+            "rowId": "_zqs0aq3h4",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_4zpmxyvpm"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "4": {
+        "tua": [
+          "_cqacp6k0n"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "5": {
+        "tua": [
+          "_ppbsqal4v"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "6": {
+        "tua": [
+          "_idpmakthp"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "7": {
+        "tua": [
+          "_5pzrrvs5j"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "8": {
+        "tua": [
+          "_9x3dt3gix"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "9": {
+        "tua": [
+          "_9nem2ppw6"
+        ],
+        "tang": [
+          {
+            "rowId": "_p75q93ymz",
+            "type": "team",
+            "teamId": "_ppbsqal4v",
+            "members": [
+              "_2am6jqrlr",
+              "_88bksz8fv",
+              "_cvui6h21z",
+              "_hj9hf4f8s"
+            ]
+          },
+          {
+            "rowId": "_f7a59fkgf",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_4zpmxyvpm"
+            ]
+          },
+          {
+            "rowId": "_1tff0x2ow",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_k3ekz9jsu",
+              "_9s7dtf7by"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "10": {
+        "tua": [
+          "_cqacp6k0n"
+        ],
+        "tang": [
+          {
+            "rowId": "_1gmrsp539",
+            "type": "team",
+            "teamId": "_idpmakthp",
+            "members": [
+              "_gssubi3yd",
+              "_rojw1y36n",
+              "_x6ukpwy21",
+              "_a53i1p8x4"
+            ]
+          },
+          {
+            "rowId": "_zjo4s53zu",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_rcdmj4k5j",
+              "_4xtlk56vz"
+            ]
+          },
+          {
+            "rowId": "_p4f9uuhh0",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_yn557z6pl"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "11": {
+        "tua": [
+          "_atbmx4g8h"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "12": {
+        "tua": [
+          "_idpmakthp"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "13": {
+        "tua": [
+          "_5pzrrvs5j"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "14": {
+        "tua": [
+          "_9x3dt3gix"
+        ],
+        "tang": [],
+        "swaps": {
+          "_9x3dt3gix": {
+            "_6k1msfca5": "_4xtlk56vz"
+          }
+        }
+      },
+      "15": {
+        "tua": [
+          "_9nem2ppw6"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "16": {
+        "tua": [
+          "_e9m6sk8dz"
+        ],
+        "tang": [
+          {
+            "rowId": "_dlwk2zx4l",
+            "type": "team",
+            "teamId": "_idpmakthp",
+            "members": [
+              "_gssubi3yd",
+              "_rojw1y36n",
+              "_x6ukpwy21",
+              "_a53i1p8x4"
+            ]
+          },
+          {
+            "rowId": "_1xjv9f4lj",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_yn557z6pl"
+            ]
+          },
+          {
+            "rowId": "_4e3ngpuax",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_vkkkhs5w6",
+              "_9k8rehrbl"
+            ]
+          }
+        ],
+        "swaps": {
+          "_e9m6sk8dz": {
+            "_4xtlk56vz": "_6k1msfca5"
+          }
+        }
+      },
+      "17": {
+        "tua": [
+          "_ppbsqal4v"
+        ],
+        "tang": [
+          {
+            "rowId": "_4qkm843s5",
+            "type": "team",
+            "teamId": "_5pzrrvs5j",
+            "members": [
+              "_a3kbt78vo",
+              "_3wywa6r7f",
+              "_ryx378jwc",
+              "_rgqqj6kja"
+            ]
+          },
+          {
+            "rowId": "_goo6kkki7",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_4zpmxyvpm"
+            ]
+          },
+          {
+            "rowId": "_9umroaby8",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_bx6momfer",
+              "_9rjk3l7es"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "18": {
+        "tua": [
+          "_idpmakthp"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "19": {
+        "tua": [
+          "_5pzrrvs5j"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "20": {
+        "tua": [
+          "_9x3dt3gix"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "21": {
+        "tua": [
+          "_9nem2ppw6"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "22": {
+        "tua": [
+          "_e9m6sk8dz"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "23": {
+        "tua": [
+          "_cqacp6k0n"
+        ],
+        "tang": [
+          {
+            "rowId": "_aynzjstdm",
+            "type": "team",
+            "teamId": "_5pzrrvs5j",
+            "members": [
+              "_a3kbt78vo",
+              "_3wywa6r7f",
+              "_ryx378jwc",
+              "_rgqqj6kja"
+            ]
+          },
+          {
+            "rowId": "_787g8p3gj",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_4zpmxyvpm"
+            ]
+          },
+          {
+            "rowId": "_lmy9qy998",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_2am6jqrlr",
+              "_hj9hf4f8s",
+              "_urgevb0zs"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "24": {
+        "tua": [
+          "_idpmakthp"
+        ],
+        "tang": [
+          {
+            "rowId": "_v86aij9ug",
+            "type": "team",
+            "teamId": "_9x3dt3gix",
+            "members": [
+              "_txcu9fvkx",
+              "_b0umwjzh5",
+              "_6k1msfca5",
+              "_62fay1jux"
+            ]
+          },
+          {
+            "rowId": "_bnm45tbpp",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_88bksz8fv",
+              "_cvui6h21z"
+            ]
+          },
+          {
+            "rowId": "_95pcvd1j5",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_yn557z6pl"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "25": {
+        "tua": [
+          "_5pzrrvs5j"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "26": {
+        "tua": [
+          "_9x3dt3gix"
+        ],
+        "tang": [],
+        "swaps": {
+          "_9x3dt3gix": {
+            "_6k1msfca5": "_4xtlk56vz"
+          }
+        }
+      },
+      "27": {
+        "tua": [
+          "_9nem2ppw6"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "28": {
+        "tua": [
+          "_e9m6sk8dz"
+        ],
+        "tang": [],
+        "swaps": {
+          "_e9m6sk8dz": {
+            "_4xtlk56vz": "_6k1msfca5"
+          }
+        }
+      },
+      "29": {
+        "tua": [
+          "_cqacp6k0n"
+        ],
+        "tang": [],
+        "swaps": {
+          "_cqacp6k0n": {
+            "_9z8rngk4e": "_9rjk3l7es"
+          }
+        }
+      },
+      "30": {
+        "tua": [
+          "_ppbsqal4v"
+        ],
+        "tang": [
+          {
+            "rowId": "_hgm4okqy4",
+            "type": "team",
+            "teamId": "_9x3dt3gix",
+            "members": [
+              "_txcu9fvkx",
+              "_b0umwjzh5",
+              "_6k1msfca5",
+              "_62fay1jux",
+              "_9rjk3l7es"
+            ]
+          },
+          {
+            "rowId": "_ahmca2dg5",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_gssubi3yd",
+              "_rojw1y36n"
+            ]
+          },
+          {
+            "rowId": "_3tsq9fquj",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_yn557z6pl"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "31": {
+        "tua": [
+          "_5pzrrvs5j"
+        ],
+        "tang": [
+          {
+            "rowId": "_qf0z4bm80",
+            "type": "team",
+            "teamId": "_9nem2ppw6",
+            "members": [
+              "_ppepch2as",
+              "_e7qloxdzt",
+              "_oo21wcxfk",
+              "_q2mpotw2t"
+            ]
+          },
+          {
+            "rowId": "_5br9bap3p",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_4zpmxyvpm"
+            ]
+          },
+          {
+            "rowId": "_lds35um5q",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_x6ukpwy21",
+              "_a53i1p8x4"
+            ]
+          }
+        ],
+        "swaps": {}
+      }
+    },
+    "2026-6": {
+      "1": {
+        "tua": [
+          "_9x3dt3gix"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "2": {
+        "tua": [
+          "_9nem2ppw6"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "3": {
+        "tua": [
+          "_e9m6sk8dz"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "4": {
+        "tua": [
+          "_cqacp6k0n"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "5": {
+        "tua": [
+          "_atbmx4g8h"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "6": {
+        "tua": [
+          "_idpmakthp"
+        ],
+        "tang": [
+          {
+            "rowId": "_qa6f2iu3p",
+            "type": "team",
+            "teamId": "_9nem2ppw6",
+            "members": [
+              "_ppepch2as",
+              "_e7qloxdzt",
+              "_oo21wcxfk",
+              "_q2mpotw2t"
+            ]
+          },
+          {
+            "rowId": "_059j2p5kq",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_a3kbt78vo",
+              "_ryx378jwc"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "7": {
+        "tua": [
+          "_9x3dt3gix"
+        ],
+        "tang": [
+          {
+            "rowId": "_ps88blyg7",
+            "type": "team",
+            "teamId": "_e9m6sk8dz",
+            "members": [
+              "_k3ekz9jsu",
+              "_rcdmj4k5j",
+              "_4xtlk56vz",
+              "_9s7dtf7by"
+            ]
+          },
+          {
+            "rowId": "_cazvf8hw5",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_3wywa6r7f",
+              "_rgqqj6kja"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "8": {
+        "tua": [
+          "_9nem2ppw6"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "9": {
+        "tua": [
+          "_e9m6sk8dz"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "10": {
+        "tua": [
+          "_cqacp6k0n"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "11": {
+        "tua": [
+          "_ppbsqal4v"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "12": {
+        "tua": [
+          "_idpmakthp"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "13": {
+        "tua": [
+          "_5pzrrvs5j"
+        ],
+        "tang": [
+          {
+            "rowId": "_4hxo2rls5",
+            "type": "team",
+            "teamId": "_e9m6sk8dz",
+            "members": [
+              "_k3ekz9jsu",
+              "_rcdmj4k5j",
+              "_4xtlk56vz",
+              "_9s7dtf7by"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "14": {
+        "tua": [
+          "_9nem2ppw6"
+        ],
+        "tang": [
+          {
+            "rowId": "_w39fs6roj",
+            "type": "team",
+            "teamId": "_cqacp6k0n",
+            "members": [
+              "_vkkkhs5w6",
+              "_bx6momfer",
+              "_9k8rehrbl",
+              "_9rjk3l7es"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "15": {
+        "tua": [
+          "_e9m6sk8dz"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "16": {
+        "tua": [
+          "_cqacp6k0n"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "17": {
+        "tua": [
+          "_atbmx4g8h"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "18": {
+        "tua": [
+          "_idpmakthp"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "19": {
+        "tua": [
+          "_5pzrrvs5j"
+        ],
+        "tang": [],
+        "swaps": {
+          "_5pzrrvs5j": {
+            "_ryx378jwc": "_ppepch2as",
+            "_rgqqj6kja": "_e7qloxdzt"
+          }
+        }
+      },
+      "20": {
+        "tua": [
+          "_9x3dt3gix"
+        ],
+        "tang": [
+          {
+            "rowId": "_ttfcbxl65",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_ryx378jwc",
+              "_rgqqj6kja",
+              "_9rjk3l7es",
+              "_xy22fn4rt"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "21": {
+        "tua": [
+          "_e9m6sk8dz"
+        ],
+        "tang": [
+          {
+            "rowId": "_nksatt2zm",
+            "type": "team",
+            "teamId": null,
+            "members": []
+          },
+          {
+            "rowId": "_4nqreu4bf",
+            "type": "person",
+            "teamId": null,
+            "members": [
+              "_cvui6h21z",
+              "_hj9hf4f8s",
+              "_q2mpotw2t",
+              "_4zpmxyvpm"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "22": {
+        "tua": [
+          "_cqacp6k0n"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "23": {
+        "tua": [
+          "_ppbsqal4v"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "24": {
+        "tua": [
+          "_idpmakthp"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "25": {
+        "tua": [
+          "_5pzrrvs5j"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "26": {
+        "tua": [
+          "_9x3dt3gix"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "27": {
+        "tua": [
+          "_9nem2ppw6"
+        ],
+        "tang": [
+          {
+            "rowId": "_bz7ft3i5f",
+            "type": "team",
+            "teamId": "_ppbsqal4v",
+            "members": [
+              "_2am6jqrlr",
+              "_88bksz8fv",
+              "_cvui6h21z",
+              "_hj9hf4f8s"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "28": {
+        "tua": [
+          "_cqacp6k0n"
+        ],
+        "tang": [
+          {
+            "rowId": "_pmmnca8ow",
+            "type": "team",
+            "teamId": "_idpmakthp",
+            "members": [
+              "_gssubi3yd",
+              "_rojw1y36n",
+              "_x6ukpwy21",
+              "_a53i1p8x4"
+            ]
+          }
+        ],
+        "swaps": {}
+      },
+      "29": {
+        "tua": [
+          "_atbmx4g8h"
+        ],
+        "tang": [],
+        "swaps": {}
+      },
+      "30": {
+        "tua": [
+          "_idpmakthp"
+        ],
+        "tang": [],
+        "swaps": {}
+      }
+    }
+  },
+  "holidays": {
+    "2026-1-1": "🎉 Tết Dương Lịch",
+    "2026-1-28": "🎉 Giao Thừa Âm Lịch",
+    "2026-1-29": "🎉 Mùng 1 Tết",
+    "2026-1-30": "🎉 Mùng 2 Tết",
+    "2026-1-31": "🎉 Mùng 3 Tết",
+    "2026-2-1": "🎉 Mùng 4 Tết",
+    "2026-2-2": "🎉 Mùng 5 Tết",
+    "2026-3-3": "🎉 Rằm tháng Giêng",
+    "2026-3-8": "🎉 Quốc tế Phụ nữ",
+    "2026-5-1": "🎉 Quốc tế Lao động",
+    "2026-9-2": "🎉 Quốc khánh",
+    "2026-4-27": "Giỗ tổ Hùng Vương",
+    "2026-4-30": "Giải phóng miền Nam",
+    "2026-6-20": "thẳng tiến Hải Tiến",
+    "2026-6-21": "thẳng tiến Hải Tiến"
+  }
+}
